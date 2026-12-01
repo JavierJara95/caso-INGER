@@ -1,0 +1,15 @@
+langgraph
+langgraph-checkpoint-sqlite
+langchain-core
+langchain-groq
+langsmith
+sentence-transformers
+faiss-cpu
+pandas
+numpy
+plotly
+psutil
+streamlit
+python-docx
+matplotlib
+pytest

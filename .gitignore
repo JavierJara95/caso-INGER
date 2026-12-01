@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.log
+**/secret*
+observabilidad_ep3/
+reportes/
+*.key
