@@ -1,0 +1,15 @@
+{
+  "fecha_utc": "2026-11-29T22:20:02.748+00:00",
+  "n_escenarios_base": 8,
+  "p95_base_ms": 9124.53,
+  "frecuencia_error_base_pct": 0.0,
+  "consistencia_estructural_pct": 100.0,
+  "langsmith_estado": "VERIFICADO",
+  "hallazgos": [
+    "Sin anomalías sobre los umbrales exploratorios; ampliar la muestra antes de afirmar estabilidad."
+  ],
+  "recomendaciones": [
+    "Mantener anonimización, mínimo privilegio y separación de escritura; evaluar calidad y coste en un banco mayor."
+  ],
+  "criterios": "Umbrales exploratorios para prototipo, no SLA institucional."
+}

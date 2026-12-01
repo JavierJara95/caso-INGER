@@ -1,0 +1,9 @@
+{
+  "ocho_escenarios": true,
+  "trazas_langsmith": true,
+  "seguridad_local": true,
+  "dashboard_exportado": true,
+  "logs_exportados": true,
+  "metricas_exportadas": true,
+  "informe_generado": true
+}

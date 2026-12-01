@@ -1,0 +1,64 @@
+{
+  "estado": "EVIDENCIA_EJECUTADA",
+  "n": 14,
+  "correctos": 14,
+  "exactitud_funcional_pct": 100.0,
+  "frecuencia_error_pct": 0.0,
+  "latencia_p50_ms": 5081.05,
+  "latencia_p95_ms": 12181.94,
+  "latencia_promedio_ms": 5759.85,
+  "precision_fuentes_media_pct": 100.0,
+  "precision_referencia_media_pct": 100.0,
+  "cobertura_referencia_media_pct": 100.0,
+  "tokens_medios": 1432.7,
+  "spans_por_operacion": [
+    {
+      "nombre": "agente",
+      "n": 14,
+      "promedio_ms": 5759.9,
+      "p95_ms": 12181.94
+    },
+    {
+      "nombre": "ChatGroq",
+      "n": 25,
+      "promedio_ms": 3089.1,
+      "p95_ms": 9866.66
+    },
+    {
+      "nombre": "operacion",
+      "n": 220,
+      "promedio_ms": 1062.9,
+      "p95_ms": 8940.98
+    },
+    {
+      "nombre": "buscar_conocimiento",
+      "n": 3,
+      "promedio_ms": 45.6,
+      "p95_ms": 56.57
+    },
+    {
+      "nombre": "registrar_borrador",
+      "n": 2,
+      "promedio_ms": 6.7,
+      "p95_ms": 11.66
+    },
+    {
+      "nombre": "consultar_registros",
+      "n": 10,
+      "promedio_ms": 1.6,
+      "p95_ms": 3.82
+    },
+    {
+      "nombre": "revisar_caso",
+      "n": 8,
+      "promedio_ms": 1.3,
+      "p95_ms": 1.5
+    }
+  ],
+  "errores": {},
+  "fecha_utc": "2026-11-29T22:20:00.412+00:00",
+  "consistencia_estructural_pct": 100.0,
+  "langsmith_trazas": 50,
+  "langsmith_estado": "VERIFICADO",
+  "seguridad_controles_conformes": 4
+}
