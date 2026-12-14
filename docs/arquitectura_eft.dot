@@ -1,0 +1,20 @@
+digraph inger {
+  graph [rankdir=LR, bgcolor="white", pad=0.28, nodesep=0.42, ranksep=0.6, fontname="DejaVu Sans"];
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, penwidth=1.3, color="#AAC4D2", fillcolor="#F1F7FA", margin="0.14,0.12"];
+  edge [color="#657F91", penwidth=1.6, arrowsize=0.75];
+  usuario [label="Profesional\n(demo)",fillcolor="#DDEFFA"];
+  acceso [label="SEGURIDAD\nToken + rol + hilo\nDLP de entrada",fillcolor="#FCE4E0",color="#C66C5F"];
+  agente [label="LangGraph\nPlanificador y cola\nde herramientas",fillcolor="#E7ECFC",color="#8898C7"];
+  rag [label="RAG híbrido\nConsulta exacta\nFAISS semántico"];
+  fuentes [label="Datos ficticios\n+ referencias públicas\nMINSAL / BCN",fillcolor="#EFF6E7",color="#93B28A"];
+  groq [label="Groq API\nSalida estructurada",fillcolor="#E7ECFC"];
+  verificador [label="VERIFICACIÓN\nFuentes + DLP salida\nPermisos de escritura",fillcolor="#FCE4E0",color="#C66C5F"];
+  memoria [label="SQLite / Drive\nMemoria y checkpoints",fillcolor="#FFF5DE"];
+  observabilidad [label="Métricas + auditoría\nsin consultas ni PII\nLangSmith metadatos",fillcolor="#FFF5DE"];
+  salida [label="Resumen / borrador\nValidación humana",fillcolor="#DDEFFA"];
+  usuario->acceso->agente->rag->groq->verificador->salida;
+  fuentes->rag [label="fuentes"];
+  agente->memoria [dir=both];
+  acceso->observabilidad [style=dashed];
+  verificador->observabilidad [style=dashed];
+}

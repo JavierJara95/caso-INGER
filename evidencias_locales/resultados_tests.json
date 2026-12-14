@@ -1,0 +1,10 @@
+{
+  "fecha": "2026-12-12",
+  "origen": "pruebas_locales_sin_api",
+  "pruebas_aprobadas": 18,
+  "pruebas_totales": 18,
+  "validacion_groq_real": false,
+  "validacion_langsmith_real": false,
+  "validacion_colab_real": false,
+  "basado_en": "caso-INGER_v5 EP3"
+}
